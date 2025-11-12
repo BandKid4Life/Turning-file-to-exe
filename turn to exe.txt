@@ -1,0 +1,10 @@
+pyinstaller --onefile --windowed --icon=logo.ico crosslister.py
+
+
+pyinstaller --noconsole --onefile ^
+--icon "logo.ico" ^
+--add-data "mercari_categories.txt.txt;." ^
+--add-data "depop1.txt;." ^
+--add-data "depop2.txt;." ^
+--add-data "logo.ico;." ^
+crosslister.py
